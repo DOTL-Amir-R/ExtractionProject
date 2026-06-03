@@ -68,8 +68,6 @@ crashlytics-build.properties
 # ==========================================
 # Custom Assets to Ignore (Proprietary/Commercial)
 # ==========================================
-
-
 /[Aa]ssets/NeoFPS/
 /[Aa]ssets/NeoFPS/**
 /[Aa]ssets/NeoFPS.meta
