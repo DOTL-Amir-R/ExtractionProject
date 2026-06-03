@@ -1,10 +1,4 @@
-# ==========================================
-# Custom Assets to Ignore (Proprietary/Commercial)
-# ==========================================
-/[Aa]ssets/Emerald AI/
-/[Aa]ssets/Emerald AI.meta
-/[Aa]ssets/NeoFPS/
-/[Aa]ssets/NeoFPS.meta
+
 
 # ==========================================
 # Unity Standard Ignored Folders & Files
@@ -70,3 +64,16 @@ sysinfo.txt
 
 # Crashlytics generated file
 crashlytics-build.properties
+
+# ==========================================
+# Custom Assets to Ignore (Proprietary/Commercial)
+# ==========================================
+
+
+/[Aa]ssets/NeoFPS/
+/[Aa]ssets/NeoFPS/**
+/[Aa]ssets/NeoFPS.meta
+
+/[Aa]ssets/Emerald AI/
+/[Aa]ssets/Emerald AI/**
+/[Aa]ssets/Emerald AI.meta
