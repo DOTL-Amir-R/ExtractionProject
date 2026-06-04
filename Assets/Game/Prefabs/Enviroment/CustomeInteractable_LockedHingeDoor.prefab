@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 4065085176549631031}
   - component: {fileID: 4063802014224230825}
   m_Layer: 0
-  m_Name: InteractableDoors_LockedHingeDoor
+  m_Name: CustomeInteractable_LockedHingeDoor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32,9 +32,8 @@ Transform:
   m_Children:
   - {fileID: 4178635485271701303}
   - {fileID: 4178552086556288107}
-  - {fileID: 7093244503993975505}
   m_Father: {fileID: 0}
-  m_RootOrder: 1
+  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: -88.127, z: 0}
 --- !u!114 &4065085176549631031
 MonoBehaviour:
@@ -107,7 +106,7 @@ MonoBehaviour:
   m_Children:
     m_Keys: f76d4ccf
     m_Values:
-    - {fileID: 2603653041857958251}
+    - {fileID: 0}
     m_GameObject: {fileID: 4063802014224230825}
   m_PrefabStrongID: -1047323030
   expandChildObjects: 0
@@ -951,160 +950,3 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_Surface:
     m_Value: 1
---- !u!1001 &5014642162484920083
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 2
-    m_TransformParent: {fileID: 7093244503993975505}
-    m_Modifications:
-    - target: {fileID: 1831736835430849610, guid: a451347960d672642950d216a46b6152, type: 3}
-      propertyPath: m_Name
-      value: InteractiveKeyRingPickup_Demo
-      objectReference: {fileID: 0}
-    - target: {fileID: 2938026383965789675, guid: a451347960d672642950d216a46b6152, type: 3}
-      propertyPath: m_RootOrder
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2938026383965789675, guid: a451347960d672642950d216a46b6152, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -0.79
-      objectReference: {fileID: 0}
-    - target: {fileID: 2938026383965789675, guid: a451347960d672642950d216a46b6152, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.011
-      objectReference: {fileID: 0}
-    - target: {fileID: 2938026383965789675, guid: a451347960d672642950d216a46b6152, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0.86
-      objectReference: {fileID: 0}
-    - target: {fileID: 2938026383965789675, guid: a451347960d672642950d216a46b6152, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.973844
-      objectReference: {fileID: 0}
-    - target: {fileID: 2938026383965789675, guid: a451347960d672642950d216a46b6152, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2938026383965789675, guid: a451347960d672642950d216a46b6152, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.22721782
-      objectReference: {fileID: 0}
-    - target: {fileID: 2938026383965789675, guid: a451347960d672642950d216a46b6152, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2938026383965789675, guid: a451347960d672642950d216a46b6152, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2938026383965789675, guid: a451347960d672642950d216a46b6152, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 26.267002
-      objectReference: {fileID: 0}
-    - target: {fileID: 2938026383965789675, guid: a451347960d672642950d216a46b6152, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9172084034906811666, guid: a451347960d672642950d216a46b6152, type: 3}
-      propertyPath: m_KeyCodes.Array.data[0]
-      value: demo_lock_key
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_AddedGameObjects: []
-  m_SourcePrefab: {fileID: 100100000, guid: a451347960d672642950d216a46b6152, type: 3}
---- !u!114 &2603653041857958251 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7040708277186014840, guid: a451347960d672642950d216a46b6152, type: 3}
-  m_PrefabInstance: {fileID: 5014642162484920083}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 421f12c4cc2c4614f9e0616ef942cf44, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!4 &7877465438624260856 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 2938026383965789675, guid: a451347960d672642950d216a46b6152, type: 3}
-  m_PrefabInstance: {fileID: 5014642162484920083}
-  m_PrefabAsset: {fileID: 0}
---- !u!1001 &7088896077642482693
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 2
-    m_TransformParent: {fileID: 4170938731236847061}
-    m_Modifications:
-    - target: {fileID: 1874634120475592, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-      propertyPath: m_Name
-      value: Prop_InfoPoint
-      objectReference: {fileID: 0}
-    - target: {fileID: 4667598524892884, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-      propertyPath: m_RootOrder
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 4667598524892884, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -2.14
-      objectReference: {fileID: 0}
-    - target: {fileID: 4667598524892884, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4667598524892884, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -0.935
-      objectReference: {fileID: 0}
-    - target: {fileID: 4667598524892884, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.4542944
-      objectReference: {fileID: 0}
-    - target: {fileID: 4667598524892884, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4667598524892884, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.89085156
-      objectReference: {fileID: 0}
-    - target: {fileID: 4667598524892884, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4667598524892884, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4667598524892884, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 125.961006
-      objectReference: {fileID: 0}
-    - target: {fileID: 4667598524892884, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 114527767597719066, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-      propertyPath: m_Info
-      value: This door is locked, and can only be opened once unlocked using the
-        keys on the table.
-      objectReference: {fileID: 0}
-    - target: {fileID: 114527767597719066, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-      propertyPath: m_Title
-      value: 'Locked
-
-        Door'
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 4667598524892884, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 7877465438624260856}
-  m_SourcePrefab: {fileID: 100100000, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
---- !u!4 &7093244503993975505 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4667598524892884, guid: 4ec3d31339b953f4eb7e015de46ebecf, type: 3}
-  m_PrefabInstance: {fileID: 7088896077642482693}
-  m_PrefabAsset: {fileID: 0}
